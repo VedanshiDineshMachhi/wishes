@@ -1,0 +1,10 @@
+# Plain static site: a single HTML file with inline CSS/JS, no build step.
+[build]
+  publish = "."
+  command = ""
+
+# The site has no index.html, so serve the birthday page at the site root.
+[[redirects]]
+  from = "/"
+  to = "/birthday.html"
+  status = 200
